@@ -1,0 +1,111 @@
+site_name: Protocol Explorer
+site_description: Энциклопедия сетевых протоколов
+site_url: !ENV [SITE_URL, "https://val00000.github.io/protocol-explorer/"]
+repo_url: !ENV [REPO_URL, ""]
+repo_name: GitHub
+theme:
+  name: material
+  language: ru
+  logo: assets/logo.svg
+  favicon: assets/logo.svg
+  font: false
+  features:
+    - navigation.path
+    - navigation.footer
+    - navigation.top
+    - navigation.indexes
+    - search.highlight
+    - search.suggest
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Включить тёмную тему
+    - scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Включить светлую тему
+plugins:
+  - search:
+      lang: [ru, en]
+validation:
+  nav:
+    omitted_files: warn
+    not_found: warn
+  links:
+    not_found: warn
+    anchors: warn
+    unrecognized_links: warn
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+extra_css:
+  - stylesheets/extra.css
+extra_javascript:
+  - javascripts/extra.js
+nav:
+  - Главная: index.md
+  - Основы компьютерных сетей: introduction/index.md
+  - Основы:
+      - fundamentals/index.md
+      - QUIC: fundamentals/quic.md
+      - TCP: fundamentals/tcp.md
+      - UDP: fundamentals/udp.md
+      - IP: fundamentals/ip.md
+      - BGP: fundamentals/bgp.md
+      - IPv6: fundamentals/ipv6.md
+      - ICMP: fundamentals/icmp.md
+      - IGMP: fundamentals/igmp.md
+      - Ethernet: fundamentals/ethernet.md
+      - PPPoE: fundamentals/pppoe.md
+      - Wi-Fi: fundamentals/wifi.md
+  - Приложения:
+      - applications/index.md
+      - HTTP: applications/http.md
+      - WebSocket: applications/websocket.md
+      - WebRTC: applications/webrtc.md
+      - SIP: applications/sip.md
+      - RTSP: applications/rtsp.md
+      - RTMP: applications/rtmp.md
+      - DNS: applications/dns.md
+      - DHCP: applications/dhcp.md
+      - NTP: applications/ntp.md
+      - Captive Portal: applications/portal.md
+      - SMTP: applications/smtp.md
+      - POP3: applications/pop3.md
+      - IMAP: applications/imap.md
+      - FTP: applications/ftp.md
+      - SMB: applications/smb.md
+      - HTTP Proxy: applications/proxy.md
+      - SOCKS5: applications/socks.md
+      - Reverse Proxy: applications/reverse.md
+      - Modbus: applications/modbus.md
+  - Безопасность:
+      - security/index.md
+      - HTTPS: security/https.md
+      - DNS over HTTPS: security/doh.md
+      - DNSSEC: security/dnssec.md
+      - WPA3: security/wpa3.md
+      - RADIUS: security/radius.md
+      - SSH: security/ssh.md
+      - TLS/SSL: security/tls.md
+      - WireGuard: security/wireguard.md
+      - IPsec: security/ipsec.md
+  - Взаимосвязи:
+      - relationships/index.md
+      - Карта протоколов: relationships/map.md
+  - Практические сценарии: scenarios/index.md
+  - Сравнения:
+      - comparisons/index.md
+      - Сводная таблица: comparisons/catalog.md
+  - Самопроверка: quiz.md
+  - Глоссарий: glossary.md
+  - Источники: sources.md

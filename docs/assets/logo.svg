@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Protocol Explorer">
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#172b49"/>
+  <path d="M16 40l15-19 16 7M31 21l7 24m-22-5 22 5" fill="none" stroke="#b9d8ff" stroke-width="2.8" stroke-linecap="round"/>
+  <circle cx="16" cy="40" r="5.2" fill="#64b5f6"/>
+  <circle cx="31" cy="21" r="6" fill="#f5f7fc"/>
+  <circle cx="47" cy="28" r="5.2" fill="#ae9bea"/>
+  <circle cx="38" cy="45" r="4.8" fill="#56d2c2"/>
+</svg>

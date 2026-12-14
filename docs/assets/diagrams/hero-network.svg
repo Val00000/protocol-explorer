@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 322" role="img" aria-labelledby="title">
+  <title id="title">Клиент, шлюз, DNS и веб-сервер</title>
+  <defs>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M25 0H0v25" fill="none" stroke="#6e9ec9" stroke-opacity=".23"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="528" height="320" rx="22" fill="#122642" stroke="#46698b"/>
+  <rect x="10" y="10" width="510" height="302" rx="15" fill="url(#grid)"/>
+  <g fill="none" stroke-width="2">
+    <path d="M104 204h146l146-96" stroke="#6ab7ff"/>
+    <path d="M250 204l146 48" stroke="#b19cec" stroke-dasharray="6 7"/>
+    <circle cx="250" cy="204" r="42" stroke="#6ab7ff" opacity=".25"/>
+    <circle cx="396" cy="108" r="41" stroke="#61d9c9" opacity=".23"/>
+    <circle cx="396" cy="252" r="37" stroke="#b19cec" opacity=".25"/>
+  </g>
+  <g font-family="Segoe UI, sans-serif" font-size="15" font-weight="650" fill="#edf5ff">
+    <text x="104" y="264" text-anchor="middle">Клиент</text>
+    <text x="250" y="268" text-anchor="middle">Шлюз</text>
+    <text x="396" y="47" text-anchor="middle">Веб-сервер</text>
+    <text x="396" y="309" text-anchor="middle">DNS</text>
+  </g>
+  <g stroke-width="2" fill="#1b365a">
+    <rect x="71" y="171" width="66" height="66" rx="16" stroke="#6ab7ff"/>
+    <rect x="218" y="172" width="64" height="64" rx="16" stroke="#6ab7ff"/>
+    <rect x="363" y="75" width="66" height="66" rx="16" stroke="#61d9c9"/>
+    <rect x="367" y="223" width="58" height="58" rx="15" stroke="#b19cec"/>
+  </g>
+  <g fill="none" stroke="#eef5ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M88 191h32v20H88zm-4 26h40m111-13h30m-25-8-8 8 8 8m19-16 8 8-8 8"/>
+    <rect x="381" y="94" width="30" height="12" rx="2"/>
+    <rect x="381" y="111" width="30" height="12" rx="2"/>
+    <path d="M386 100h1m-1 17h1m7-17h12m-12 17h12"/>
+    <circle cx="396" cy="252" r="12"/>
+    <ellipse cx="396" cy="252" rx="5" ry="12"/>
+    <path d="M384 252h24"/>
+  </g>
+  <g>
+    <rect x="162" y="196" width="24" height="16" rx="4" fill="#6ab7ff"/>
+    <path d="M168 201h11m-11 6h7" stroke="#162c49" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="327" cy="153" r="5" fill="#61d9c9"/>
+    <circle cx="318" cy="227" r="4" fill="#b19cec"/>
+  </g>
+</svg>
